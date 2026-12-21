@@ -4,7 +4,7 @@
 *.duckdb.wal
 
 # references, documents
-docs/
+docs/references/
 
 # Python
 __pycache__/
